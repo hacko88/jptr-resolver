@@ -1,0 +1,17 @@
+[package]
+name = "jptr-resolver"
+version = "0.1.0"
+edition = "2021"
+authors = ["Claire Dawson"]
+description = "Resolve RFC 6901 JSON Pointer paths against a JSON document."
+license = "MIT"
+
+[dependencies]
+
+[lib]
+name = "jptr"
+path = "src/lib.rs"
+
+[[bin]]
+name = "jptr"
+path = "src/main.rs"
